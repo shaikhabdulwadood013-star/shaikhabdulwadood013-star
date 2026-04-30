@@ -20,6 +20,3 @@
   <img src="https://skillicons.dev/icons?i=python,flask,html,css,js,cpp,java,git,github" />
 </p>
 </p>
-<p align="center">
-  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="500"/>
-</p>
